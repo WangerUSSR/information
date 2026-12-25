@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8efe0"/>
+      <stop offset="1" stop-color="#a7d6b7"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#286b4c"/>
+      <stop offset="1" stop-color="#174b38"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" fill="url(#bg)"/>
+  <circle cx="975" cy="95" r="115" fill="#f3f6d8" opacity=".65"/>
+  <circle cx="180" cy="100" r="76" fill="#fff" opacity=".35"/>
+  <path d="M0 416c160-82 300-67 444-13s295 52 427-4 231-58 329-14v175H0Z" fill="#79bd91" opacity=".6"/>
+  <path d="M0 475c190-35 365-26 527 8s369 8 673-34v111H0Z" fill="#519a70" opacity=".55"/>
+  <rect x="280" y="376" width="640" height="36" rx="18" fill="url(#table)"/>
+  <path d="M360 410h36l-20 126h-34Zm444 0h36l18 126h-34Z" fill="#286b4c"/>
+  <g>
+    <circle cx="385" cy="230" r="58" fill="#d58c68"/>
+    <path d="M325 230c4-61 111-91 122-4-31-13-61-32-82-53-4 24-19 43-40 57Z" fill="#3d3b39"/>
+    <path d="M298 365c4-78 39-111 88-111s84 33 88 111v16H298Z" fill="#f3f3df"/>
+    <path d="M323 358h129v16H323z" fill="#d8b27f"/>
+  </g>
+  <g>
+    <circle cx="600" cy="211" r="62" fill="#a8674d"/>
+    <path d="M537 211c-3-69 116-89 126-8-27-4-58-20-77-43-10 22-27 39-49 51Z" fill="#282d2a"/>
+    <path d="M505 365c2-91 40-122 95-122s93 31 95 122v16H505Z" fill="#f2c56b"/>
+    <path d="M575 251h40v119h-40z" fill="#eab75a"/>
+  </g>
+  <g>
+    <circle cx="817" cy="230" r="58" fill="#edb18a"/>
+    <path d="M758 232c-2-71 101-96 120-17-25-3-57-21-76-42-5 25-20 45-44 59Z" fill="#68473e"/>
+    <path d="M729 365c4-78 39-111 88-111s84 33 88 111v16H729Z" fill="#e5f1e7"/>
+    <path d="M755 355h124v18H755z" fill="#91bba0"/>
+  </g>
+  <rect x="66" y="54" width="174" height="14" rx="7" fill="#2f7854" opacity=".55"/>
+  <rect x="66" y="82" width="106" height="10" rx="5" fill="#2f7854" opacity=".3"/>
+</svg>
